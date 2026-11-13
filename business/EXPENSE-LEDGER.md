@@ -176,4 +176,4 @@ Money that came in to keep the work alive, recorded beside the expenses it paid 
 
 | Date | From | Amount | For | What it paid | Receipt | Note |
 |---|---|---|---|---|---|---|
-| Nov 2026 | Isaiah Kenney Zimbleman (The Holy Earth Foundation) | $1,000 | work on THEF's GitHub rollout and the command center | prop-firm and TradeCopia subscriptions, groceries, phone bill | Christopher to fill (how it was paid) | public by Christopher's choice (Nov 6, 2026): it kept the desks running while the bank was at zero |
+| Nov 2026 | Isaiah Kenney Zimbleman, **personally** (not through The Holy Earth Foundation; corrected Nov 13 on Christopher's word) | $1,000 | thanks for the work on THEF's GitHub rollout and the command center | prop-firm and TradeCopia subscriptions, groceries, phone bill | Christopher to fill (how it was paid) | public by Christopher's choice (Nov 6, 2026): it kept the desks running while the bank was at zero. A personal gift between people, not an organisation's payment; whether any of it is income or support for the business is a CPA question |
