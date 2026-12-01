@@ -1,8 +1,18 @@
+<div align="center">
+
+<img src="../assets/icons/scroll-text.svg" width="56" height="56" alt="">
+
 # The expense ledger
+
+![Kind](https://img.shields.io/badge/Kind-ledger-800020?style=flat-square)
+![Since](https://img.shields.io/badge/Since-2026--11--04-5c1a2b?style=flat-square)
+![Rule](https://img.shields.io/badge/Rule-a_CPA_decides_every_row-64748b?style=flat-square)
+
+</div>
 
 *Every tool, service and machine the work runs on. Prices are list prices with the date read, or blank until read; the business share is Christopher's call on each row, and a CPA decides what the return says. Started 2026-11-04 from SOP-ARB-008 (the tech stack, an inventory of the iMac read 2026-11-03), the round-six proposals, `/Applications` as listed on 2026-11-04, and Christopher's own list. Add rows; never erase one, mark it ended. The rules each row is read against are in [IRS-NOTES.md](IRS-NOTES.md).*
 
-## How to read a row
+## <img src="../assets/icons/book-open.svg" width="24" height="24" alt=""> How to read a row
 
 | Column | Means |
 |---|---|
@@ -14,9 +24,9 @@
 
 A row at **$0** is still a row: the point of the ledger is that nothing the work runs on is missing from it, and a free tool that becomes paid, or that another person would have to buy, is found here first.
 
-## Software and services
+## <img src="../assets/icons/layers.svg" width="24" height="24" alt=""> Software and services
 
-### The fleet and its engines
+### <img src="../assets/icons/bot.svg" width="20" height="20" alt=""> The fleet and its engines
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -31,7 +41,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | ntfy | phone alerts for the desks (SOP-ARB-005) | free tier today; **Supporter proposed** | $0 now; Supporter $5/month (3 reserved topics), Pro $10/month (10), read ntfy.sh 2026-11-06 | monthly | 100% | 2026 | | proposed Nov 6: reserve the three public names (`fortunatrades-perps-live`, `fortuna-market-news`, `fortunatrades-arb-live`) so only the desks can post to them; Christopher to decide |
 | shields.io badges, GitHub Pages | the badges on every page; the public twins' hosting | free | $0 | | 100% | | | |
 
-### Development tools
+### <img src="../assets/icons/git-pull-request.svg" width="20" height="20" alt=""> Development tools
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -59,7 +69,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | Windows 11 (guest licence) | Windows-only trading tools, when one is named | planned | Christopher to fill; Microsoft requires "a unique license... for each instance" (proposal 013) | one-time per VM | 100% | planned | | the licence question is step 4 of 013's test |
 | Autodesk Fusion 2603.1.15 | design and machining software in `~/Applications`; no part of the work | personal-use licence as far as known | Christopher to fill if a paid plan | | personal | | | the name trap: nothing to do with VMware Fusion |
 
-### Trading
+### <img src="../assets/icons/history.svg" width="20" height="20" alt=""> Trading
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -76,7 +86,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | `astra-native-main`, `astra-native-service` (MCP servers) | purpose unverified | not checked | $0 as far as known | | ? | | | named in the trading-assistant project |
 | Two MCP servers named for an organisation's domain | an organisation's tools, not this ledger's | not this ledger's | | | | | | counted in SOP-ARB-008, not named |
 
-### Communications
+### <img src="../assets/icons/globe.svg" width="20" height="20" alt=""> Communications
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -91,7 +101,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | Mobile carrier plan (the iPhone's line) | the phone the desks ring; the hotspot when Starlink drops | subscription | Christopher to fill | monthly | mixed | | carrier billing | a phone plan's business share is a split (Publication 334) |
 | Starlink | the connection the monitors and sessions run on | subscription | Christopher to fill | monthly | mixed | | Starlink billing | the business share of a home connection is a split, like a phone |
 
-### Security, backup and storage
+### <img src="../assets/icons/shield-check.svg" width="20" height="20" alt=""> Security, backup and storage
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -102,7 +112,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | iCloud+ (2 TB) | the git-safety bundles, phone backup, shared folders | subscription | $9.99/month (Apple's US price; verify on the day) | monthly | mixed | | Apple receipts | the 710 MB of bundles is a sliver of it |
 | AppleCare (if any) | cover for the iMac or the iPhone | subscription or one-time | Christopher to fill if held | | mixed | | Apple receipts | |
 
-### Sites, names and everyday apps
+### <img src="../assets/icons/link.svg" width="20" height="20" alt=""> Sites, names and everyday apps
 
 | Item | What it does for the work | Kind | Price (read on) | Billing | Business share | Since | Receipt | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +123,7 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | Capital One Shopping, PayPal Honey, Desktop Verse, Memory Diag | browser helpers, a verse on the desktop, a memory checker | free as far as the inventory shows | $0 | | personal | | | listed so `/Applications` has no gap |
 | DappU coursework | the Web3 engineering training behind the dappu/ repos | one-time | Christopher to fill | | ? | 2025–2026 | | education that maintains or improves skills in a present trade is a recognised category; a new trade is not; a CPA draws the line |
 
-## Hardware
+## <img src="../assets/icons/monitor-smartphone.svg" width="24" height="24" alt=""> Hardware
 
 | Item | What it does for the work | Kind | Price | Owner | Business share | Since | Note |
 |---|---|---|---|---|---|---|---|
@@ -129,11 +139,11 @@ A row at **$0** is still a row: the point of the ledger is that nothing the work
 | Starlink dish and router | the connection's hardware | hardware | Christopher to fill (bought or leased with the plan) | Christopher | mixed | | |
 | Nebra outdoor miner (Helium) | a past DePIN experiment | hardware | paid | Christopher | ended | | the frontier had its pilgrims (011 addendum) |
 
-## The home office (a CPA question, recorded for when it is asked)
+## <img src="../assets/icons/landmark.svg" width="24" height="24" alt=""> The home office (a CPA question, recorded for when it is asked)
 
 The simplified method is $5 per square foot of space used "regularly and exclusively" for the trade, up to 300 square feet (Publication 334, 2025). The regular method (Form 8829) would instead take a share of the home's actual costs, electricity among them; the workstation runs all day, so that share is real but unmeasured: Christopher to fill if the regular method is ever weighed. The desk's corner would have to be measured and used only for the work. Nothing is claimed by this page; it only keeps the facts ready.
 
-## What it would take to replace Christopher
+## <img src="../assets/icons/workflow.svg" width="24" height="24" alt=""> What it would take to replace Christopher
 
 *The honest account Christopher asked for on Nov 4: the seats, subscriptions and machines another person would need to run the same desks for the organisations this lab serves through its tech work. The ledger above is the detail; this is the sum, by desk. Where a price says "Christopher to fill", the sum does too.*
 
@@ -150,7 +160,7 @@ The simplified method is $5 per square foot of space used "regularly and exclusi
 
 **Known monthly subscriptions today, from the rows with a price:** GitHub Pro $4 (proposed) + iCloud+ $9.99 = **$13.99**, with every other plan still "Christopher to fill". That gap is the next thing this page closes; see below.
 
-## What to add next
+## <img src="../assets/icons/list-checks.svg" width="24" height="24" alt=""> What to add next
 
 - The exact plans and prices for Claude, Littlebird, Firecrawl, TradingView, Starlink, the mobile carrier, Intego, 1Password, NordVPN, Wix, Nitro, Spotify.
 - Each domain as a row.
@@ -160,10 +170,10 @@ The simplified method is $5 per square foot of space used "regularly and exclusi
 
 *Not tax advice. Kept so the truth is cheap to tell.*
 
-## Contributed support (recorded, not characterised)
+## <img src="../assets/icons/users-round.svg" width="24" height="24" alt=""> Contributed support (recorded, not characterised)
 
 Money that came in to keep the work alive, recorded beside the expenses it paid so the ledger reads whole. Nothing here asserts a tax treatment; a CPA decides ([IRS-NOTES.md](./IRS-NOTES.md)).
 
 | Date | From | Amount | For | What it paid | Receipt | Note |
 |---|---|---|---|---|---|---|
-| Nov 2026 | Isaiah Kenney Zimbleman (The Holy Earth Foundation) | $1,000 | work on THEF's GitHub rollout and the command center | prop-firm and TradeCopia subscriptions, groceries, phone bill | Christopher to fill (how it was paid) | public by Christopher's choice (Nov 6, 2026): it kept the desks running while the bank was at zero |
+| Nov 2026 | Isaiah Kenney Zimbleman, **personally** (not through The Holy Earth Foundation; corrected Nov 13 on Christopher's word) | $1,000 | thanks for the work on THEF's GitHub rollout and the command center | prop-firm and TradeCopia subscriptions, groceries, phone bill | Christopher to fill (how it was paid) | public by Christopher's choice (Nov 6, 2026): it kept the desks running while the bank was at zero. A personal gift between people, not an organisation's payment; whether any of it is income or support for the business is a CPA question |
